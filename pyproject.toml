@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "dev-local-ssl-manager"
+version = "0.1.0"
+description = "A CLI tool to generate, manage, and monitor local development SSL certificates for secure HTTPS testing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "click", "cryptography"]
+dependencies = ["cryptography"]
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/dev-local-ssl-manager"
